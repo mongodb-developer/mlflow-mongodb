@@ -134,14 +134,14 @@ jobs:
           path: dist/
 
       - name: Set up signing credentials
-        uses: mongodb-labs/drivers-github-tools/setup@93fbe45aa64cf4d57ea3198423eb0e46e8cd402d # v3.1.2
+        uses: mongodb-labs/drivers-github-tools/setup@034ec34103f5a8080e19e09af25f0f6b7597bf8a # v3.2.0
         with:
           aws_role_arn: ${{ secrets.AWS_SIGNING_ROLE_ARN }}
           aws_region_name: ${{ secrets.AWS_SIGNING_REGION }}
           aws_secret_id: ${{ secrets.AWS_SIGNING_SECRET_ID }}
 
       - name: Sign distributions with Garasign
-        uses: mongodb-labs/drivers-github-tools/gpg-sign@93fbe45aa64cf4d57ea3198423eb0e46e8cd402d # v3.1.2
+        uses: mongodb-labs/drivers-github-tools/gpg-sign@034ec34103f5a8080e19e09af25f0f6b7597bf8a # v3.2.0
         with:
           filenames: dist/*
 
